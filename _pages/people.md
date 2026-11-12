@@ -68,7 +68,7 @@ nav_order: 4
             {% include figure.html path="assets/img/people/kate.png" title="Shang-Ling Hsu" class="img-fluid rounded-circle z-depth-1 mx-auto" width="75%" %}
         </div>
         <h5 style="text-align:center;">Shang-Ling Hsu</h5>
-        <p style="text-align:center;"><i>Ph.D. Student</i></p>
+        <p style="text-align:center;"><i>Ph.D. Candidate</i></p>
         <p style="text-align:center;"></p>
     </div>
 </div>
@@ -79,7 +79,7 @@ nav_order: 4
             {% include figure.html path="assets/img/people/chen.jpg" title="Chen Chu" class="img-fluid rounded-circle z-depth-1 mx-auto" width="75%" %}
         </div>
         <h5 style="text-align:center;">Chen Chu</h5>
-        <p style="text-align:center;"><i>Ph.D. Student</i></p>
+        <p style="text-align:center;"><i>Ph.D. Candidate</i></p>
         <p style="text-align:center;"></p>
     </div>
     <div class="col-sm mt-5 mt-md-0">

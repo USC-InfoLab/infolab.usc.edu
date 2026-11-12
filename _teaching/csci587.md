@@ -21,3 +21,4 @@ redirect_from:
 - [Fall 2024](./../csci587/F24/)
 - [Spring 2025](./../csci587/S25/)
 - [Spring 2026](./../csci587/S26/)
+- [Spring 2027](./../csci587/S27/)

@@ -215,6 +215,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - _posts/hidden
 keep_files:
   - CNAME
   - .nojekyll
