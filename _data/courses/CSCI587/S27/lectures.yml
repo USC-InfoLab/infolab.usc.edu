@@ -8,19 +8,7 @@
   logistics:
 
 - date: 01/13
-  lecturer: TBA
-  title: >
-    <strong> Geospatial Data Applications </strong>
-  slides: "/assets/pdf/courses/csci587/slides/session2-geospatial_data_apps.pdf"
-  homework:
-  logistics:
-
-- date: 01/18
-  title: >
-    <strong> Martin Luther King’s Birthday Holiday, No Class </strong> 
-
-- date: 01/20
-  lecturer: TBA
+  lecturer: Dr. Shahriar Shamsian
   title: >
     <strong> Fundamentals of Computational Geometry </strong>
   slides: /assets/pdf/courses/csci587/slides/session3-comp_geom-dr_shamsiam.pdf
@@ -28,28 +16,32 @@
     # - <a href="https://infolab.usc.edu//teaching/csci587_syllabus/" target="_blank">Readings 1-6</a>
   logistics:
 
-- date: 01/25
+- date: 01/18
+  title: >
+    <strong> Martin Luther King’s Birthday Holiday, No Class </strong> 
+
+- date: 01/20
   title: >
     <strong> Spatial Indexes	</strong>
   slides: /assets/pdf/courses/csci587/slides/session2-spatial-indexes-no-rtree.pdf
   homework: 
     - <a href="https://infolab.usc.edu/assets/pdf/courses/csci587/papers/spatial%20data%20structures.pdf" target="_blank">Spatial Data Structures by Hanan Samet</a>
-  logistics:  <strong> HW1 is released </strong>.
+  logistics:
   # supplementary_material:
   #   - KdTree Material <a href="https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/KDtree.html" target="_blank">(a)</a>, 
   #     <a href="https://www.baeldung.com/cs/k-d-trees" target="_blank">(b)</a>,
   #     <a href="https://en.wikipedia.org/wiki/K-d_tree" target="_blank">(c)</a>  
 
-- date: 01/27
+- date: 01/25
   title: >
     <strong> Spatial Indexes: R-Trees </strong>
   slides: /assets/pdf/courses/csci587/slides/session3-spatial-index-rtree.pdf
   homework:
     - <a href="https://infolab.usc.edu/assets/pdf/courses/csci587/papers/rtree.pdf" target="_blank"> R-Trees, A dynamic index for spatial searching </a>
     - <a href="https://infolab.usc.edu/assets/pdf/courses/csci587/papers/rstar.pdf" target="_blank"> R+-Trees, A dynamic index for multi-dimensional objects</a>
-  logistics: 
+  logistics:  <strong> HW1 is released </strong>.
 
-- date: 02/01
+- date: 01/27
   title: >
     <strong> Nearest Neighbor Queries	</strong>
   slides: /assets/pdf/courses/csci587/slides/session4-nn-query.pdf
@@ -57,7 +49,7 @@
     -  <a href="https://infolab.usc.edu/assets/pdf/courses/csci587/papers/Nearest%20Neighbor%20Queries.pdf" target="_blank"> Nearest Neighbor Queries </a>
   logistics: 
 
-- date: 02/03
+- date: 02/01
   title: >
     <strong> Reverse k-Nearest Neighbor Queries	</strong>
   slides: /assets/pdf/courses/csci587/slides/session5-rknn.pdf
@@ -65,7 +57,7 @@
     - <a href="https://www.vldb.org/conf/2004/RS20P1.PDF" target="_blank"> Reverse kNN Search in Arbitrary Dimensionality </a>
   logistics: 
 
-- date: 02/08
+- date: 02/03
   title: >
     <strong> Skyline Queries	</strong>
   slides: /assets/pdf/courses/csci587/slides/session6-skyline.pdf
@@ -73,7 +65,7 @@
     - <a href="https://dl.acm.org/doi/pdf/10.1145/872757.872814" target="_blank"> An Optimal and Progressive Algorithm for Skyline Queries </a>
   logistics:
 
-- date: 02/10
+- date: 02/08
   title: >
     <strong> Spatial Skyline Queries	</strong>
   slides: /assets/pdf/courses/csci587/slides/session7-spatial-skyline.pdf
@@ -81,6 +73,14 @@
     - <a href="https://www.vldb.org/conf/2006/p751-sharifzadeh.pdf" target="_blank"> The Spatial Skyline Queries </a>
     - <a href="https://dl.acm.org/doi/pdf/10.1145/1567274.1567276" target="_blank"> Processing Spatial Skyline Queries in Both Vector Spaces and Spatial Network Databases </a>
   logistics: 
+
+- date: 02/10
+  title: >
+    <strong> VoR Trees	</strong>
+  slides: /assets/pdf/courses/csci587/slides/session8-vor-tree.pdf
+  homework:
+    - <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36592.pdf" target="_blank"> VoR-Tree; R-trees with Voronoi Diagrams for Efficient Processing of Spatial Nearest Neighbor Queries </a>
+  logistics:
 
 - date: 02/15
   title: >
@@ -91,37 +91,21 @@
 
 - date: 02/17
   title: >
-    <strong> VoR Trees	</strong>
-  slides: /assets/pdf/courses/csci587/slides/session8-vor-tree.pdf
-  homework:
-    - <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36592.pdf" target="_blank"> VoR-Tree; R-trees with Voronoi Diagrams for Efficient Processing of Spatial Nearest Neighbor Queries </a>
-  logistics:
-
-- date: 02/22
-  title: >
-    <strong> Neural Architectures for Geospatial Intelligence </strong>
-  slides: "/assets/pdf/courses/csci587/slides/Neural Architectures for CS587.pdf"
-  homework:
-    - <a href="https://udlbook.github.io/udlbook/" target="_blank"> (Optional) Understanding Deep Learning </a>
-  logistics: HW1 Due. <strong> HW2 is released </strong>.
-
-- date: 02/24
-  title: >
     <strong> Spatial Queries: Continuous Nearest Neighbor	I </strong>
   slides: /assets/pdf/courses/csci587/slides/session9-tp-queries.pdf
   homework:
     - <a href="https://dl.acm.org/doi/pdf/10.1145/564691.564730" target="_blank"> Time-Parameterized Queries in Spatio-Temporal Databases </a>
   logistics:
 
-- date: 03/01
+- date: 02/22
   title: >
     <strong> Spatial Queries: Continuous Nearest Neighbor II	</strong>
   slides: /assets/pdf/courses/csci587/slides/session10-cnn.pdf
   homework:
     - <a href="https://www.vldb.org/conf/2002/S09P02.pdf" target="_blank"> Continuous Nearest Neighbor Search </a>
-  logistics:
+  logistics: HW1 Due. <strong> HW2 is released </strong>.
 
-- date: 03/03
+- date: 02/24
   title: >
     <strong> Spatial Queries on non-Euclidean Space: Road Networks I </strong>
   slides: /assets/pdf/courses/csci587/slides/session11-INE.pdf
@@ -129,7 +113,7 @@
     - <a href="https://www.vldb.org/conf/2003/papers/S24P02.pdf" target="_blank"> Query Processing in Spatial Network Databases </a>
   logistics:
 
-- date: 03/08
+- date: 03/01
   title: >
     <strong> Spatial Queries on non-Euclidean Space: Road Networks II </strong>
   slides: /assets/pdf/courses/csci587/slides/session12-VN3.pdf
@@ -138,10 +122,7 @@
     - <a href="https://infolab.usc.edu/assets/pdf/courses/csci587/papers/dasfaa2012_ugur.pdf" target="_blank"> Indexing Network Voronoi Diagrams </a>
   logistics:
 
-- date: 03/10
-  title: Midterm Exam 1
-
-- date: 03/22
+- date: 03/03
   title: >
     <strong> Spatial Queries on non-Euclidean Space: Road Networks III </strong>
   slides: /assets/pdf/courses/csci587/slides/session13-distance-browsing.pdf
@@ -149,7 +130,7 @@
     - <a href="https://dl.acm.org/doi/pdf/10.1145/1376616.1376623" target="_blank"> Scalable Network Distance Browsing in Spatial Databases </a>
   logistics:
 
-- date: 03/24
+- date: 03/08
   title: > 
     <strong> Spatial Queries on non-Euclidean Space: Time-dependent Road Network </strong>
   slides: "/assets/pdf/courses/csci587/slides/Session14-TDSP & kNN.pdf"
@@ -159,7 +140,10 @@
     - <a href="https://infolab.usc.edu/assets/pdf/courses/csci587/papers/dexa2010.pdf" target="_blank"> Efficient K-Nearest Neighbor Search in Time-Dependent Spatial Networks </a>
   logistics:
 
-- date: 03/29
+- date: 03/10
+  title: Midterm Exam 1
+
+- date: 03/22
   lecturer:
   title: >
     <strong> Trajectory-based Routing / Reachability Analysis </strong>
@@ -169,7 +153,7 @@
     - <a href="https://arxiv.org/pdf/2411.01325" target="_blank"> TrajRoute; Rethinking Routing with a Simple Trajectory-Based Approach </a>
   logistics:
 
-- date: 03/31
+- date: 03/24
   title: >
     <strong> Spatial Crowdsourcing </strong>
   slides: /assets/pdf/courses/csci587/slides/session19-spatial-crowdsourcing.pdf
@@ -178,20 +162,9 @@
     - <a href="https://dl.acm.org/doi/10.1145/2525314.2525370" target="_blank"> Maximizing the number of worker's self-selected tasks in spatial crowdsourcing </a>
     - <a href="https://dl.acm.org/doi/10.1145/2820783.2820831" target="_blank"> Task matching and scheduling for multiple workers in spatial crowdsourcing </a>
     - <a href="https://dl.acm.org/doi/10.1145/2996913.2996974" target="_blank"> Price-aware Real-time Ride-sharing at Scale; An Auction-based Approach </a>
-  logistics: HW2 Due. <strong> HW3 is released </strong>.
+  logistics:
 
-- date: 04/05
-  lecturer:
-  title: >
-    <strong> Spatio-Temporal Forecasting Tasks </strong>
-  slides: "/assets/pdf/courses/csci587/slides/Lecture20-spatio-temporal-forecasting-2026_04_06.pdf"
-  homework:
-    - <a href="https://arxiv.org/pdf/1609.02907" target="_blank"> Semi-Supervised Classification with Graph Convolutional Networks </a>
-    - <a href="https://arxiv.org/pdf/1707.01926" target="_blank"> Diffusion Convolutional Recurrent Neural Network; Data-driven Traffic Forecasting </a>
-    - <a href="https://dl.acm.org/doi/pdf/10.1145/3589132.3625567" target="_blank"> Learning Dynamic Graphs from All Contextual Information for Accurate Point-of-Interest Visit Forecasting </a>
-  logistics: 
-
-- date: 04/07
+- date: 03/29
   title: >
     <strong> Geo-Social </strong>
   slides: "/assets/pdf/courses/csci587/slides/Session21-GeoSocial.pdf"
@@ -202,7 +175,7 @@
     - <a href="https://cse.hkust.edu.hk/faculty/dimitris/PAPERS/SIGMOD15-MGP.pdf" target="_blank"> Real-Time Multi-Criteria Social Graph Partitioning; A Game Theoretic Approach </a>
   logistics:
 
-- date: 04/12
+- date: 03/31
   title: >
     <strong> Location Privacy </strong>
   slides: /assets/pdf/courses/csci587/slides/session22-location_privacy.pdf
@@ -211,9 +184,9 @@
     - <a href="https://hal.inria.fr/hal-01114241/document" target="_blank"> Geo-indistinguishability, A Principled Approach to Location Privacy </a>
     - <a href="https://dl.acm.org/doi/pdf/10.1145/3588701" target="_blank"> A Neural Approach to Spatio-Temporal Data Release with User-Level Differential Privacy </a>
     - <a href="https://www.vldb.org/pvldb/vol15/p1066-zeighami.pdf" target="_blank"> A Neural Database for Diferentially Private Spatial Range Queries </a>
-  logistics:
+  logistics: HW2 Due. <strong> HW3 is released </strong>.
 
-- date: 04/14
+- date: 04/05
   title: >
     <strong> Geo Privacy </strong>
   slides: /assets/pdf/courses/csci587/slides/session22-geo-privacy.pdf
@@ -223,7 +196,28 @@
     - <a href="https://ieeexplore.ieee.org/document/8509301" target="_blank"> Privacy-Preserving Online Task Assignment in Spatial Crowdsourcing with Untrusted Server </a>
   logistics:
 
-- date: 04/19
+- date: 04/07
+  title: >
+    <strong> Neural Architectures for Geospatial Intelligence </strong>
+  slides: "/assets/pdf/courses/csci587/slides/Neural Architectures for CS587.pdf"
+  homework:
+    - <a href="https://udlbook.github.io/udlbook/" target="_blank"> (Optional) Understanding Deep Learning </a>
+  logistics:
+
+
+- date: 04/12
+  lecturer:
+  title: >
+    <strong> Spatio-Temporal Forecasting Tasks </strong>
+  slides: "/assets/pdf/courses/csci587/slides/Lecture20-spatio-temporal-forecasting-2026_04_06.pdf"
+  homework:
+    - <a href="https://arxiv.org/pdf/1609.02907" target="_blank"> Semi-Supervised Classification with Graph Convolutional Networks </a>
+    - <a href="https://arxiv.org/pdf/1707.01926" target="_blank"> Diffusion Convolutional Recurrent Neural Network; Data-driven Traffic Forecasting </a>
+    - <a href="https://dl.acm.org/doi/pdf/10.1145/3589132.3625567" target="_blank"> Learning Dynamic Graphs from All Contextual Information for Accurate Point-of-Interest Visit Forecasting </a>
+  logistics: 
+
+
+- date: 04/14
   title: >
     <strong> Trajectory Mining and Moving Behavior Analysis </strong>
   slides: /assets/pdf/courses/csci587/slides/session23-Mobility-clustering.pdf
@@ -233,7 +227,7 @@
     - <a href="https://dl.acm.org/doi/pdf/10.1145/3589132.3625657" target="_blank"> Generating Realistic and Representative Trajectories with Mobility Behavior Clustering </a>
   logistics:
 
-- date: 04/21
+- date: 04/19
   title: >
     <strong> Location Encoding </strong>
   slides: /assets/pdf/courses/csci587/slides/CSCI-587LocationEncoding.pdf
@@ -243,7 +237,7 @@
     - <a href="https://ojs.aaai.org/index.php/AAAI/article/view/38970" target="_blank"> Geo2Vec; Shape- and Distance-Aware Neural Representation of Geospatial Entities </a>
   logistics:
 
-- date: 04/26
+- date: 04/21
   title: >
     <strong> Next Location Prediction </strong>
   slides: /assets/pdf/courses/csci587/slides/session25-mobility.pdf
@@ -253,6 +247,16 @@
     - <a href="https://dl.acm.org/doi/pdf/10.1145/3748636.3762775" target="_blank"> POIFormer; A Transformer-Based Framework for Accurate and Scalable Point-of-Interest Attribution </a>
     - <a href="https://dl.acm.org/doi/pdf/10.1145/3748636.3760459" target="_blank"> Toward Foundation Models for Mobility Enriched Geospatially Embedded Objects </a>
   logistics:
+
+- date: 04/26
+  lecturer: TBA
+  title: >
+    <strong> Geospatial AI in Era of LLMs </strong>
+  #slides: "/assets/pdf/courses/csci587/slides/session2-geospatial_data_apps.pdf"
+  homework:
+  logistics:
+
+
 
 - date: 04/28
   title: Midterm Exam 2
