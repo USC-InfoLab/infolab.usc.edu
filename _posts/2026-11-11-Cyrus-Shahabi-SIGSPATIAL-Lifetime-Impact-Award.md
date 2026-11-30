@@ -23,3 +23,19 @@ Prof. Shahabi's outstanding contributions to spatial computing and geospatial re
         {% include figure.html path="assets/img/news/Cyrus_SIGSPATIAL2026_2.jpg" title="Lifetime Impact Award citation for Cyrus Shahabi" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
+
+<div class="row mt-3">
+  <div class="col-sm mt-3 mt-md-0">
+    <iframe
+      src="https://www.youtube.com/embed/NcOBGsc9E8c"
+      title="ACM SIGSPATIAL Lifetime Impact Award"
+      class="rounded z-depth-1"
+      width="100%"
+      height="480"
+      style="border: 0;"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>

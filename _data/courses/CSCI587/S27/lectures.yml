@@ -158,6 +158,7 @@
     <strong> Spatial Crowdsourcing </strong>
   slides: /assets/pdf/courses/csci587/slides/session19-spatial-crowdsourcing.pdf
   homework:
+    - <a href="https://link.springer.com/book/9783032322753" target="_blank"> Spatial Crowdsourcing by Yongxin Tong, Yuxiang Zeng, Zimu Zhou, Lei Chen, and Cyrus Shahabi (optional book) </a>
     - <a href="https://dl.acm.org/doi/10.1145/2424321.2424346" target="_blank"> GeoCrowd; Enabling Query Answering with Spatial Crowdsourcing </a>
     - <a href="https://dl.acm.org/doi/10.1145/2525314.2525370" target="_blank"> Maximizing the number of worker's self-selected tasks in spatial crowdsourcing </a>
     - <a href="https://dl.acm.org/doi/10.1145/2820783.2820831" target="_blank"> Task matching and scheduling for multiple workers in spatial crowdsourcing </a>

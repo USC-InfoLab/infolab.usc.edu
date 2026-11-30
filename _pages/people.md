@@ -83,6 +83,12 @@ nav_order: 4
         <p style="text-align:center;"></p>
     </div>
     <div class="col-sm mt-5 mt-md-0">
+        <div class="text-center">
+            {% include figure.html path="assets/img/people/gaston.png" title="Gaston Longhitano" class="img-fluid rounded-circle z-depth-1 mx-auto" width="75%" %}
+        </div>
+        <h5 style="text-align:center;">Gaston Longhitano</h5>
+        <p style="text-align:center;"><i>Ph.D. student</i></p>
+        <p style="text-align:center;"></p>
     </div>
     <div class="col-sm mt-5 mt-md-0">
     </div>
