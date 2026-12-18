@@ -60,5 +60,4 @@ Moreover, our influence doesn't stop within these walls. Our alumni, now shaping
 
 #### Address
 
-InfoLab is directed by [Prof. Cyrus Shahabi](https://infolab.usc.edu/Shahabi/index.html). Our office is located at the third floor of the Ronald Tutor Hall of Engineering (RTH) building, at University of Southern California, Los Angeles, Room 323. Phone: (213) 821-1462.
-
+InfoLab is directed by [Prof. Cyrus Shahabi](https://infolab.usc.edu/Shahabi/index.html). Our office is located at 1031 Downey Way, Los Angeles, CA 90089. Phone: (213) 821-1462.

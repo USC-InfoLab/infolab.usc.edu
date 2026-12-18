@@ -33,14 +33,6 @@ nav_order: 4
 <div class="row">
     <div class="col-sm mt-5 mt-md-0">
         <div class="text-center">
-            {% include figure.html path="assets/img/people/ani.jpeg" title="Nripsuta Ani Saxena" class="img-fluid rounded-circle z-depth-1" width="75%" %}
-        </div>
-        <h5 style="text-align:center;">Nripsuta (Ani) Saxena</h5>
-        <p style="text-align:center;"><i>Ph.D. Candidate</i></p>
-        <p style="text-align:center;"></p>
-    </div>
-    <div class="col-sm mt-5 mt-md-0">
-        <div class="text-center">
             {% include figure.html path="assets/img/people/arash.jpeg" title="Arash Hajisafi" class="img-fluid rounded-circle z-depth-1 mx-auto" width="75%" %}
         </div>
         <h5 style="text-align:center;">Arash Hajisafi</h5>
@@ -71,9 +63,6 @@ nav_order: 4
         <p style="text-align:center;"><i>Ph.D. Candidate</i></p>
         <p style="text-align:center;"></p>
     </div>
-</div>
-
-<div class="row">
     <div class="col-sm mt-5 mt-md-0">
         <div class="text-center">
             {% include figure.html path="assets/img/people/chen.jpg" title="Chen Chu" class="img-fluid rounded-circle z-depth-1 mx-auto" width="75%" %}
@@ -82,6 +71,9 @@ nav_order: 4
         <p style="text-align:center;"><i>Ph.D. Candidate</i></p>
         <p style="text-align:center;"></p>
     </div>
+</div>
+
+<div class="row">
     <div class="col-sm mt-5 mt-md-0">
         <div class="text-center">
             {% include figure.html path="assets/img/people/gaston.png" title="Gaston Longhitano" class="img-fluid rounded-circle z-depth-1 mx-auto" width="75%" %}
@@ -89,6 +81,8 @@ nav_order: 4
         <h5 style="text-align:center;">Gaston Longhitano</h5>
         <p style="text-align:center;"><i>Ph.D. student</i></p>
         <p style="text-align:center;"></p>
+    </div>
+    <div class="col-sm mt-5 mt-md-0">
     </div>
     <div class="col-sm mt-5 mt-md-0">
     </div>
@@ -223,6 +217,12 @@ nav_order: 4
     <div class="col-sm mt-5 mt-md-0">
     </div>
     <div class="col-sm mt-5 mt-md-0">
+        <div class="text-center">
+            {% include figure.html path="assets/img/people/ani.jpeg" title="Nripsuta Ani Saxena" class="img-fluid rounded-circle z-depth-1" width="75%" %}
+        </div>
+        <h5 style="text-align:center;">Nripsuta (Ani) Saxena</h5>
+        <p style="text-align:center;">Graduated: Dec 2026</p>
+        <p style="text-align:center;"><i>Next: PostDoc, Boston College</i></p>
     </div>
     <div class="col-sm mt-5 mt-md-0">
         <div class="text-center">
